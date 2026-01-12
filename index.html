@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dog Care Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1>🐾 Dog Care Tracker</h1>
+
+    <select id="dog">
+        <option>Fajr</option>
+        <option>Jabal</option>
+    </select>
+
+    <button onclick="addShower()">Shower 🛁</button>
+    <button onclick="addVet()">Vet Visit 🏥</button>
+    <button onclick="openVaccine()">Vaccine 💉</button>
+
+    <input id="note" placeholder="Add note">
+    <button onclick="addNote()">Save Note 📝</button>
+
+    <button onclick="showStatus()">Show Status 📋</button>
+
+    <pre id="output"></pre>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
